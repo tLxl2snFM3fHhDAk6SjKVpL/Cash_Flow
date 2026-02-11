@@ -1,0 +1,157 @@
+:root {
+    --primary-blue: #00a8ff;
+    --dark-blue: #0077b6;
+    --light-sky: #e1f5fe;
+    --white: #ffffff;
+    --text-color: #2c3e50;
+    --success: #00cec9;
+    --danger: #ff7675;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: var(--text-color);
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+h1 {
+    text-align: center;
+    color: var(--dark-blue);
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Form Styling */
+.form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    background: var(--light-sky);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.form label {
+    font-weight: bold;
+    font-size: 0.9em;
+    margin-bottom: -10px;
+    color: var(--dark-blue);
+}
+
+.form input, .form select {
+    padding: 12px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form input:focus, .form select:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 8px rgba(0, 168, 255, 0.2);
+}
+
+.form button {
+    grid-column: span 2;
+    padding: 12px;
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 1em;
+}
+
+.form button:hover {
+    background: var(--dark-blue);
+    transform: translateY(-2px);
+}
+
+/* Summary Cards */
+.summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.summary p {
+    flex: 1;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    margin: 0;
+    color: white;
+}
+
+#totalIncome { background: #48c9b0; }
+#totalExpense { background: #ec7063; }
+#balance { background: var(--primary-blue); }
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th {
+    background: var(--dark-blue);
+    color: white;
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 0.85em;
+}
+
+table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #f1faff;
+}
+
+/* Export Button */
+.btn-export {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: #2d3436;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-export:hover {
+    background: #000;
+}
